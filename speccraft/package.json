@@ -1,0 +1,8 @@
+{
+  "name": "speccraft-deployment",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^2.4.0"
+  }
+}
